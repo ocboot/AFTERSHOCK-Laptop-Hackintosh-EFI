@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **AFTERSHOCK APEX 15** — [EFI Download](https://github.com/ocboot/AFTERSHOCK-Laptop-Hackintosh-EFI/releases/download/latest/AFTERSHOCK-APEX-15-EFI.7z) · [Details](https://ocboot.com/aftershock-apex-15-efi/)
+- **AFTERSHOCK APEX 15** — [EFI Download](https://github.com/ocboot/AFTERSHOCK-Laptop-Hackintosh-EFI/releases/download/latest/AFTERSHOCK-APEX-15-EFI.7z) · [Details](https://ocboot.com/aftershock-apex-15-hackintosh-efi/)
 
 ## Installation Guide
 
